@@ -1,4 +1,4 @@
-name: ai-trading-agent-sop
+name: ai-trading-agent-mcp
 description: Standard Operating Procedure for an AI agent that places real stock trades in a Robinhood agentic-trading account using three independent signals - clusters of U.S. Congress (politician) stock buys, clusters of corporate insider (SEC Form 4) open-market buys by CEOs/CFOs/directors, AND recurring prediction-market divergences on macro prints (CPI, payrolls, FOMC) expressed via ETF rotation. Use when running, configuring, or reasoning about the trading agent, when proposing a buy or sell, when evaluating a congressional/insider/macro signal, or when the user says "run the trading agent", "should I buy/sell", "check politician trades", "check insider buys", "check prediction markets", or "evaluate this trade signal". Enforces strict guardrails - long U.S. equities only, multi-member/multi-insider clusters required, open-market non-10b5-1 buys only, performance-screened politicians, divergence-only macro entries, human approval before autonomy. Do NOT use for general stock advice, crypto, options, direct event-contract trading, or any account that is not the dedicated agentic-trading account.
 version: 3.2.0
 metadata:
@@ -8,7 +8,7 @@ metadata:
 # No API keys in frontmatter - FMP key lives in the project .env, loaded by reference scripts.
 ---
 
-# AI Trading Agent SOP
+# AI Trading Agent MCP
 
 The operating instructions for an AI agent connected to a Robinhood agentic-trading account. The agent's job: make the best possible U.S. equity trades using **three independent signal sources**, each with its own qualifying gate, with human approval that graduates to autonomy. This is a domain-specific decision SOP (Skill Creator Pattern 5).
 
